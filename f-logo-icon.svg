@@ -1,0 +1,21 @@
+<svg id="f-logo" xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #31511e;
+      }
+
+      .cls-2 {
+        fill: #f6fcdf;
+      }
+    </style>
+  </defs>
+  <rect id="left_up_-out" data-name="left up -out" class="cls-1" width="220" height="220"/>
+  <path id="left_up_-in" data-name="left up -in" class="cls-2" d="M0,0H200a0,0,0,0,1,0,0V0A200,200,0,0,1,0,200H0a0,0,0,0,1,0,0V0A0,0,0,0,1,0,0Z" transform="translate(10 10)"/>
+  <rect id="right_up_-out" data-name="right up -out" class="cls-1" width="220" height="220" transform="translate(460) rotate(90)"/>
+  <path id="right_up_-in" data-name="right up -in" class="cls-2" d="M0,0H200a0,0,0,0,1,0,0V0A200,200,0,0,1,0,200H0a0,0,0,0,1,0,0V0A0,0,0,0,1,0,0Z" transform="translate(450 10) rotate(90)"/>
+  <rect id="left_down_-out" data-name="left down -out" class="cls-1" width="220" height="220" transform="translate(0 460) rotate(-90)"/>
+  <path id="left_down_-in" data-name="left down -in" class="cls-2" d="M0,0H200a0,0,0,0,1,0,0V0A200,200,0,0,1,0,200H0a0,0,0,0,1,0,0V0A0,0,0,0,1,0,0Z" transform="translate(10 450) rotate(-90)"/>
+  <rect id="right_down_-out" data-name="right down -out" class="cls-1" width="220" height="220" transform="translate(460 460) rotate(180)"/>
+  <path id="right_down_-in" data-name="right down -in" class="cls-2" d="M0,0H200a0,0,0,0,1,0,0V0A200,200,0,0,1,0,200H0a0,0,0,0,1,0,0V0A0,0,0,0,1,0,0Z" transform="translate(450 450) rotate(180)"/>
+</svg>
